@@ -61,7 +61,6 @@ exports.login = async (req, res) => {
       });
     }
 
-    // check user exists
     const user = await User.findOne({ email });
     if (!user) {
       return res.status(401).json({
@@ -69,7 +68,6 @@ exports.login = async (req, res) => {
       });
     }
 
-    // verify password
     const isMatch = await bcrypt.compare(password, user.password);
     if (!isMatch) {
       return res.status(401).json({
