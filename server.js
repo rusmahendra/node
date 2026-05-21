@@ -4,7 +4,7 @@ const express = require("express");
 const connectDB = require("./config/db");
 // const { connectRedis } = require("./config/redis");
 
-const authRoutes = require("./routes/authRoutes");
+const authRoutes = require("./routes/Routes");
 
 const app = express();
 
